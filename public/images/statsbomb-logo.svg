@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-labelledby="title">
+<title id="title">StatsBomb</title>
+<rect width="760" height="190" fill="#fff"/>
+<g transform="translate(112 95)" fill="none" stroke-width="12">
+<circle r="69" stroke="#9aa3a3" stroke-dasharray="216.8 216.8" transform="rotate(-45)"/>
+<circle r="69" stroke="#ef3028" stroke-dasharray="216.8 216.8" transform="rotate(135)"/>
+<circle r="49" stroke="#9aa3a3" stroke-dasharray="154 154" transform="rotate(-45)"/>
+<circle r="49" stroke="#ef3028" stroke-dasharray="154 154" transform="rotate(135)"/>
+<circle r="29" stroke="#9aa3a3" stroke-dasharray="91 91" transform="rotate(-45)"/>
+<circle r="29" stroke="#ef3028" stroke-dasharray="91 91" transform="rotate(135)"/>
+</g>
+<circle cx="112" cy="95" r="10" fill="#ef3028"/>
+<text x="220" y="129" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="700" letter-spacing="-4" fill="#ef3028">StatsBomb</text>
+</svg>
